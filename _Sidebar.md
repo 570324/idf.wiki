@@ -1,11 +1,4 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+[聖經真理](https://docs.google.com/drawings/d/17Nq2t2fWjKueGCKQie7p6vJMPTz2BjZVHDg0Cz7m1Aw/edit)
 
-<head>
-
-<link rel="Shortcut Icon" type="image/x-icon" href="http://www.citc.org.tw/In_Christ.ico" >
-
-<meta content="鹿港鎮召會_首頁" name="description" />
-<title>鹿港鎮召會</title>
 
                     
